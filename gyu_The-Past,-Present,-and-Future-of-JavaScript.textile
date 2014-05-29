@@ -2,31 +2,54 @@ The Past, Present, and Future of JavaScript
 자바스크립트의 과거와 현재 그리고 미래
 
 Over recent years, JavaScript has seen an impressive rise in popularity. 
-최근 몇 년 간 , 자바스크립트는 
-Initially, that
-popularity was fueled by the success of client-side scripting, but JavaScript is increasingly
-being used in a general-purpose capacity, e.g. to write server and desktop applications.
+최근 몇 년 간 , 자바스크립트는 강한 인상을 주며 인기 상승을 했다.
+
+Initially, that popularity was fueled by the success of client-side scripting, but JavaScript is increasingly being used in a general-purpose capacity, e.g. to write server and desktop applications.
+처음에는, 그 인기가 클라이언트 측 스크립팅의 성공의 연료가 되었지만, 자바스크립트는 더욱 더 범용적으로 사용되고 있다.
+
 This article examines the JavaScript phenomenon from three angles:
+이 기사는 이러한 자바스크립트 현상에 대해 세가지 각도로 살펴보고 있다.
+
 • “The past” on page 1
 • “The present” on page 5
 • “The future” on page 5
+
+
 We conclude with a wish list and a few parting thoughts.
+우리는 위시리스트와 몇 가지 생각들로 결론 내렸다.
 
 The past
 
-In 1995, Netscape’s Navigator was the dominant web browser and the company decided
-to add interactivity to HTML pages, via a lightweight programming language. They
-hired Brendan Eich to implement it. He finished a first version of the language in 10
-days, in May 1995. Its initial name was Mocha which was changed to the more Netscape-
-esque LiveScript in September. In December, Netscape and Sun had a licensing
-agreement that led to the programming language’s final name, JavaScript. At that point,
-it was included in Netscape Navigator 2.0B3.
-The name “JavaScript” hints at the originally intended role for the language: Sun’s Java
-was to provide the large-scale building blocks for web applications, while JavaScript
-was to be the glue, connecting the blocks. Obviously, that shared client-side responsibility
-never transpired: JavaScript now dominates the browser, Java is mostly dead
-there.
-JavaScript was influenced by several programming languages: The Lisp dialect Scheme
-gave it its rules for variable scoping, including closures. The Self programming language
-—a Smalltalk descendant—gave it prototypal inheritance (object-based as opposed to
-class-based).
+In 1995, Netscape’s Navigator was the dominant web browser and the company decided to add interactivity to HTML pages, via a lightweight programming language. 
+1995년, 넷스케이프의 네비게이터는 지배적인 웹 브라우저였다. 이 회사는 경량의 프로그래밍 언어를 통해 HTML페이지와의 상호작용을 추가하기로 했다.
+ 
+They hired Brendan Eich to implement it. 
+회사는 그것을 구현하기 위해 브렌든 이치를 고용했다.
+
+He finished a first version of the language in 10days, in May 1995. 
+1995년 5월, 그는 그 언어의 첫 버젼을 10일 만에 만들었다.
+
+Its initial name was Mocha which was changed to the more Netscape-esque LiveScript in September. 
+그 첫 이름은 모카였는데 9월에 라이브스크립트로 바뀌었다.
+
+In December, Netscape and Sun had a licensing agreement that led to the programming language’s final name, JavaScript. 
+12월, 넷스케이프와 썬은 자바스크립트라고 최종 명명된 프로그래밍 언어를 이끌고 나가기 위한 협약을 맺었다. 
+
+At that point, it was included in Netscape Navigator 2.0B3.
+그 시점에서 자바스크립트는넷스케이프 네비게이터 2.0B3에 포함되어 있었다.
+
+The name “JavaScript” hints at the originally intended role for the language: 
+"자바스크립트"는 언어의 본래 의도된 역할에서 힌트를 얻었다.
+
+Sun’s Java was to provide the large-scale building blocks for web applications, while JavaScript
+was to be the glue, connecting the blocks. 
+Sun사의 자바는 웹 어플리케이션을 위한 큰 규모의 빌딩 블록을 제공했고, 반면 자바스크립트는 블록들을 연결하는 접착제였다.
+
+Obviously, that shared client-side responsibility never transpired: JavaScript now dominates the browser, Java is mostly dead there.
+물론, 클라이언트 사이드의 책임을 공유하는 것은 빠지지 않았다: 현재 자바스크립트는 브라우저를 지배하고, 자바는 대부분 죽었다.
+
+JavaScript was influenced by several programming languages: The Lisp dialect Scheme gave it its rules for variable scoping, including closures. 
+자바스크립트는 몇몇 프로그래밍 언어에 의해 영향을 받았다. Lisp dialect Scheme의 변수 스코프와 클로져등의 규칙을 가져왔다.
+
+The Self programming language—a Smalltalk descendant—gave it prototypal inheritance (object-based as opposed to class-based).
+자체 프로그래밍 언어- 스몰토크의 자손-에서 프로토타입 상속에 대한 영향을 받았다.(클래스지향을 반대하는 객체지향)
