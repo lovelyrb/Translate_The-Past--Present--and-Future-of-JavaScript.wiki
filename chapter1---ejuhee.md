@@ -7,7 +7,7 @@ Initially, that popularity was fueled by the success of client-side scripting, b
 예를 들면 서버 그리고 데스크탑 어플리케이션에 쓰는 것
 
 This article examines the JavaScript phenomenon from three angles:
-이 글은 자바스크립트를 3가지 관점으로 검토했다.
+이 글은 자바스크립트를 3가지 관점으로 살펴보고 있다.
 
 • “The past” on page 1
 • “The present” on page 5
@@ -15,6 +15,8 @@ This article examines the JavaScript phenomenon from three angles:
 과거, 현재, 미래
 
 We conclude with a wish list and a few parting thoughts.
+우리는 몇 가지의 생각들과 소망들로 이야기를 맺는다.
+
 
 
 
