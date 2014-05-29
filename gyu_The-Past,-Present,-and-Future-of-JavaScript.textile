@@ -1,3 +1,5 @@
+[2014.5.29]
+
 The Past, Present, and Future of JavaScript
 자바스크립트의 과거와 현재 그리고 미래
 
