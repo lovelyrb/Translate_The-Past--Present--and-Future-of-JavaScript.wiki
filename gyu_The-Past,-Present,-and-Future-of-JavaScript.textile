@@ -48,7 +48,7 @@ was to be the glue, connecting the blocks.
 Sun사의 자바는 웹 어플리케이션을 위한 큰 규모의 빌딩 블록을 제공했고, 반면 자바스크립트는 블록들을 연결하는 접착제였다.
 
 * Obviously, that shared client-side responsibility never transpired: JavaScript now dominates the browser, Java is mostly dead there.
-물론, 클라이언트 사이드의 책임을 공유하는 것은 빠지지 않았다: 현재 자바스크립트는 브라우저를 지배하고, 자바는 대부분 빠져나갔다.
+물론, 클라이언트 사이드의 책임은 서로 공유했다: 그러나 현재 자바스크립트는 브라우저를 지배하고, 자바는 대부분 빠져나갔다.
 
 JavaScript was influenced by several programming languages: The Lisp dialect Scheme gave it its rules for variable scoping, including closures. 
 자바스크립트는 몇몇 프로그래밍 언어에 영향을 받았다. Lisp dialect Scheme의 변수 스코프와 클로져등의 규칙을 가져왔다.
