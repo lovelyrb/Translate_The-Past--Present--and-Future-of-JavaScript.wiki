@@ -1,10 +1,7 @@
-
 ***
-1.
-
 [2014.5.29]
 
-The Past, Present, and Future of JavaScript
+h1. The Past, Present, and Future of JavaScript
 자바스크립트의 과거와 현재 그리고 미래
 
 Over recent years, JavaScript has seen an impressive rise in popularity. 
@@ -24,7 +21,7 @@ This article examines the JavaScript phenomenon from three angles:
 We conclude with a wish list and a few parting thoughts.
 우리는 위시리스트와 몇 가지 생각들로 마무리 지었다.
 
-The past
+h2. The past
 
 In 1995, Netscape’s Navigator was the dominant web browser and the company decided to add interactivity to HTML pages, via a lightweight programming language. 
 1995년, 넷스케이프의 네비게이터는 지배적인 웹 브라우저였다. 이 회사는 HTML페이지와 상호작용 할 수 있는 경량의 프로그래밍 언어를 추가하기로 했다.
@@ -62,15 +59,19 @@ The Self programming language—a Smalltalk descendant—gave it prototypal inhe
 
 
 ***
-2.
-
 [2014.5.30]
 
-Because JavaScript was supposed to support Java, Netscape management demanded
-that its syntax be similar to Java’s. That ruled out using other existing scripting languages
-such as Perl, Python or TCL. However, even though JavaScript’s syntax is similar
-to Java’s, it is quite a different language. [1 on page 33]
-Standardization
+Because JavaScript was supposed to support Java, Netscape management demanded that its syntax be similar to Java's. 
+자바스크립트는 자바를 지원해 왔기 때문에, 넷스케이프사는 자바스크립트의 문법이 자바와 유사할 것을 요구했다.
+
+That ruled out using other existing scripting languages such as Perl, Python or TCL.
+그로 인해 펄, 파이썬, TCL과 같은 다른 스크립팅 언어들을 사용 못하게 되었다.
+
+However, even though JavaScript’s syntax is similar to Java’s, it is quite a different language. [1 on page 33]
+그러나, 자바스크립트의 문법이 자바의 문법과 유사할 지라도, 그 둘은 아주 다른 언어이다.
+
+h2. Standardization
+
 After JavaScript came out, Microsoft implemented the same language, under the different
 name JScript, in Internet Explorer 3.0 (August 1996). Netscape decided to
 standardize JavaScript and asked the standards organization Ecma International to host
