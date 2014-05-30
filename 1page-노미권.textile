@@ -110,5 +110,39 @@ And Node.js is listed, even though Jaxer existed before it.
 
 ***
 
+1997-Dynamic HTML. Dynamic HTML allows one to dynamically change the content and appearance of a web page.
+1997년-동적인 HTML. 동적인 HTML은 한가지를 허용했다. 그것은 동적으로 컨텐츠와 웹페이지의 외형을 바꾸는 것이다.
+That is achieved by manipulating the Document 0bject Model(DOM) of the page: changing content, changing style, showing and hiding elements, etc.
+그것은 페이지의 문서 객체 모델을 조작함으로써 성취되었다. : 콘텐츠를 바꾸는 것, 스타일을 바꾸는 것, 요소들을 보여주고 숨기는 것, 등등.
+Dynamic HTML appeared first in Internet Explorer4 and in Netscape Navigator4.
+동적인 HTML은 Internet Explorer4와 Netscape Navigator4에서 처음으로 나타났다.
+
+1999-XMLHttpRequest. This API lets a client-side script send an HTTP or HTTPS request to a server and get back data, usually in a text format (XML, HTML, JSON). 
+1999년-XMLHttpRequest. 이 API는 클라이언트 측 스크립트가 서버에 HTTP 또는 HTTPS 요청을 전송하고, 보통의 텍스트 포멧(XML, HTML, JSON)으로 데이터를 돌려 받게 한다.
+It was introduced in Internet Explorer5.
+그것은 Internet Explorer5에서 소개 되었다.
++ let : ~ 만들다, 빠지게 하다, ~ 시키다. 등등.
+
+2001-JSON, a JavaScript-based data exchange format.
+2001년-JSON, 자바스크립트 기반의 데이터 교환 형식.
+In 2001, Douglas Crockford named and documented JSON (JavaScript Object Notation)-a Lisp-like idea to use JavaScript syntax to store data in text format.
+2001년, 더글라스 크락포드는 텍스트 형식의 데이터를 저장하는 자바스크립트 문법을 사용하는 Lisp와 같은 아이디어인 JSON을 이름짓고 문서화 했다.
+JSON use JavaScript literals for object, arrays, strings, numbers, and booleans to represent structured data.
+JSON은 구조화된 데이터를 표현하는 객체, 배열, 스트링, 숫자 그리고 불리언 값을 위해 자바스크립트 리터럴을 사용한다.
+Example: 예를 들면:
+{
+  "first": Jane",
+  "last": "Porter",
+  "married": true,
+  "born": 1890,
+  "friends": [ "Tarzan", "cheeta" ]
+}
+
+Over the years, JSON has become a popular lightweight alternative to XML, especially when structured data is to be represented and not markup.
+몇년동안, JSON은 XML의 인기있는 경량화 대안이 되었다. 특히 마크업이 아닌 구조화된 데이터를 표시할 때...
+Naturally, JSON은 JavaScript를 통해서 소비되기 쉽다.
+
+
+
 
 
