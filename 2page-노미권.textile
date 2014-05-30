@@ -7,7 +7,9 @@ That ruled out using other existing scripting languages such as Perl, Python or 
 However, even though JavaScript’s syntax is similar to Java’s, it is quite a different language. [1 on page 33]
 그러나, 비록 자바스크립트의 문법이 자바와 유사할 지라도 그것은 아주 다른 언어이다.
 + quite : 아주
-Standardization After JavaScript came out, Microsoft implemented the same language, under the different
+Standardization 
+
+After JavaScript came out, Microsoft implemented the same language, under the different
 name JScript, in Internet Explorer 3.0 (August 1996). 
 Netscape decided to standardize JavaScript and asked the standards organization Ecma International to host
 the standard. 
