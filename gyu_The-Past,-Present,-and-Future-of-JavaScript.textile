@@ -71,14 +71,24 @@ However, even though JavaScript’s syntax is similar to Java’s, it is quite a
 그러나, 자바스크립트의 문법이 자바의 문법과 유사할 지라도, 그 둘은 아주 다른 언어이다.
 
 h2. Standardization
+표준화
 
-After JavaScript came out, Microsoft implemented the same language, under the different
-name JScript, in Internet Explorer 3.0 (August 1996). Netscape decided to
-standardize JavaScript and asked the standards organization Ecma International to host
-the standard. Work on a specification called ECMA-262 started in November 1996.
-The first edition of ECMA-262 came out in June 1997. Because Sun (now Oracle) had
-a trademark on the word Java, the language to be standardized couldn’t be called Java-
-Script. Hence, the following naming was chosen: ECMAScript is the name of the standard
+After JavaScript came out, Microsoft implemented the same language, under the different name JScript, in Internet Explorer 3.0 (August 1996). 
+자바스크립트가 나온 이후, 마이크로소프트는 Internet Explorer 3.0에서 동작하는 JScript라는 똑같은 언어를 만들었다.(1996년 8월) 
+Netscape decided to standardize JavaScript and asked the standards organization Ecma International to host
+the standard. 
+넷스케이프는 자바스크립트를 표준화 하기로 결정하고, 표준화 기구인 Ecma International에 요청을 했다.
+
+Work on a specification called ECMA-262 started in November 1996.
+1996년 11월, ECMA-262라 불리는 명세서에 대한 작업이 시작됬었다.
+
+The first edition of ECMA-262 came out in June 1997. 
+ECMA-262의 첫번째 버젼이 1997년 7월에 나오게 됬다.
+
+Because Sun (now Oracle) had a trademark on the word Java, the language to be standardized couldn’t be called Java-Script. 
+
+
+Hence, the following naming was chosen: ECMAScript is the name of the standard
 language, its implementations are officially called JavaScript, JScript, etc. Naturally,
 when talking unofficially about either the standard or its implementations, one
 mostly uses the term JavaScript. The current version of ECMAScript is 5.1, which
