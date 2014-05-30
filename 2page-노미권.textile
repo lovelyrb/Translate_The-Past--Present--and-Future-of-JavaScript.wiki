@@ -1,12 +1,12 @@
 Because JavaScript was supposed to support Java, Netscape management demanded that its syntax be similar to Java’s. 
 자바스크립트는 자바를 지원해왔기 때문에 Netscape 관리?는 자바의 문법과 유사할 것을 요구했다.
-* demand : 요구하다.
++ demand : 요구하다.
 That ruled out using other existing scripting languages such as Perl, Python or TCL. 
 그것은 Perl, Python 이나 TCL같은 다른 존재하는 스크립팅 언어의 사용을 제외했다.
-* rule out : 제외하다.
++ rule out : 제외하다.
 However, even though JavaScript’s syntax is similar to Java’s, it is quite a different language. [1 on page 33]
 그러나, 비록 자바스크립트의 문법이 자바와 유사할 지라도 그것은 아주 다른 언어이다.
-* quite : 아주
++ quite : 아주
 Standardization After JavaScript came out, Microsoft implemented the same language, under the different
 name JScript, in Internet Explorer 3.0 (August 1996). 
 Netscape decided to standardize JavaScript and asked the standards organization Ecma International to host
