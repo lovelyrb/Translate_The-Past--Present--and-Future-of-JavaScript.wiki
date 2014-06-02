@@ -123,7 +123,7 @@ It is interesting to note that ECMAScript is not managed by the World Wide Web C
 TC39 and the W3C collaborate wherever there is overlap between JavaScript and HTML5.
 TC39와 W3C는 자바스크립트와 HTML5가 함께 하는 곳이라면 언제는 공동 작업을 할 수 있다.
 
-h2.Historic JavaScript milestones 
+h2. Historic JavaScript milestones 
 
 It took JavaScript a long time to make an impact. 
 자바스크립트 마일스톤은 영향력 있는 자바스크립트를 만들기 위해 오랜 시간이 걸렸다.?
