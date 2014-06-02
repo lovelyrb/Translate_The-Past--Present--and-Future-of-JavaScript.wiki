@@ -142,22 +142,28 @@ Over the years, JSON has become a popular lightweight alternative to XML, especi
 몇년동안, JSON은 XML의 인기있는 경량화 대안이 되었다. 특히 마크업이 아닌 구조화된 데이터를 표시할 때...
 Naturally, JSON은 JavaScript를 통해서 소비되기 쉽다.
 
-2004—Dojo Toolkit, a framework for programming JavaScript in the large. The
-Dojo Toolkit facilitates programming in the large by providing the necessary infrastructure:
-an inheritance library, a module system, an API for desktop-style graphical
-widgets, etc.
-2005—Ajax, browser-based desktop-class applications. Ajax is a collection of
-technologies that brings a level of interactivity to web pages that rivals that of desktop
-applications. One impressive example of what can be achieved via Ajax was introduced
-in February 2005: Google Maps. You were able to pan and zoom over a map of the
-world, but only the content that was currently visible was downloaded to the browser.
-After Google Maps came out, Jesse James Garrett noticed that it shared certain traits
-with other interactive websites. He called these traits “Ajax,” an acronym for Asynchronous
-JavaScript and XML. The two cornerstones of Ajax are: First, loading content
-asynchronously in the background (via XMLHttpRequest). Second, dynamically updating
-the current page with the results (via dynamic HTML). That was a considerable
-usability improvement from always performing complete page reloads.
+2004—Dojo Toolkit, a framework for programming JavaScript in the large. 
+2004년-Dojo 툴킷, 큰 자바스크립트 프로그래밍을 위한 프레임워크.
+The Dojo Toolkit facilitates programming in the large by providing the necessary infrastructure:
+an inheritance library, a module system, an API for desktop-style graphical widgets, etc.
+Dojo 툴킷은 필요한 하부구조를 제공함으로써 큰 프로그래밍을 용이하게 한다 : 상속 라이브러리, 모듈 시스템, 데스크탑스타일 그래픽 위젯을 위한 API등.
 
+2005—Ajax, browser-based desktop-class applications. 
+2005년-Ajax, 브라우저 기반의 데스트톱 수준(?)의 애플리케이션.
+Ajax is a collection of technologies that brings a level of interactivity to web pages that rivals that of desktop applications. 
+Ajax는 데스트톱 애플리케이션의 라이별인 웹페이지의 상호작용 수준을 가져오는 기술의 모음이다.
+
+One impressive example of what can be achieved via Ajax was introduced in February 2005: Google Maps. 
+Ajax를 통해서 성취할 수 있는 하나의 인상적인 예는 2005년 2월에 소개되었다 : Google Maps. 
+* You were able to pan and zoom over a map of the world, but only the content that was currently visible was downloaded to the browser.
+당신은 세계의 지도를 팬하고 줌 할 수 있다? 하지만 현재 표시한 내용은 단지 브라우저에 다운로드 된다.
+After Google Maps came out, Jesse James Garrett noticed that it shared certain traits with other interactive websites. 
+Google Maps가 나온 이후에, Jesse James Garrett는 다른 상호작용 웹사이트와 특정한 특성을 나눌 수 있음을 알았다.
+He called these traits “Ajax,” an acronym for Asynchronous JavaScript and XML. 
+그는 이러한 특성을 "Ajax"라고 불렀다, 비동기 자바스크립트와 XML을 위한 acronym.
+The two cornerstones of Ajax are: First, loading content asynchronously in the background (via XMLHttpRequest). 
+Second, dynamically updating the current page with the results (via dynamic HTML). That was a considerable
+usability improvement from always performing complete page reloads.
 
 
 
