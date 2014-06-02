@@ -129,7 +129,8 @@ Many technologies existed for a while until they were discovered by the mainstre
 This section describes what happened since JavaScript’s creation until today. 
 이 섹션에서는 자바스크립트 생성 이후 오늘 까지 무슨일이 있었는지에 대해 설명한다
 Throughout, only the most popular projects are mentioned and many are ignored, even if they were first. 
-전반적으로, 인기있는 프로젝트들은  먼저 언급되었고,  많은 이들은 무시했다. 비록 그들이 처음일 지라도?
+전반적으로, 인기있는 프로젝트들만이 업급되어졌고, 비록 먼저 나왔더라도 나머지 것들은 무시되었다.
 Two examples: the Dojo Toolkit is listed, but there is also the lesser-known qooxdoo, which was created around the same time.
- 
+두 가지 예를 들면: 도조와 구두는 같은 시기에 나왔지만 두조만이 리스트되었고 구두는 덜 알려졌다. 
 And Node.js is listed, even though Jaxer existed before it.
+jaxer가 먼저 존재했지만 node.js만ㅇ 리스트되었다.
