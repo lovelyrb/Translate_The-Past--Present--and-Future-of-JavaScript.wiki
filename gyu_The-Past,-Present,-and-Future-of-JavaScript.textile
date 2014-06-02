@@ -85,32 +85,47 @@ Work on a specification called ECMA-262 started in November 1996.
 The first edition of ECMA-262 came out in June 1997. 
 ECMA-262의 첫번째 버젼이 1997년 7월에 나오게 됬다.
 
-Because Sun (now Oracle) had a trademark on the word Java, the language to be standardized couldn’t be called Java-Script. 
+Because Sun (now Oracle) had a trademark on the word Java, the language to be standardized couldn’t be called Java-Script.
 
+Sun사가 '자바'라는 단어에 등록상표가 되있기에, 그 표준 언어는 자바스크립트라고 불릴 수 없었다.
 
-Hence, the following naming was chosen: ECMAScript is the name of the standard
-language, its implementations are officially called JavaScript, JScript, etc. Naturally,
-when talking unofficially about either the standard or its implementations, one
-mostly uses the term JavaScript. The current version of ECMAScript is 5.1, which
-means the same as ECMA-262, edition 5.1. That version has also become an ISO standard:
-ISO/IEC 16262:2011.
+Hence, the following naming was chosen: ECMAScript is the name of the standard language, its implementations are officially called JavaScript, JScript, etc. 
+따라서, 다음과 같은 이름이 결정되었다:  ECMAScript는 표준 언어의 이름이고, 그것의 구현의 구현 공식적으로 자바스크립트나 J스크립트등으로 불렸다.
+Naturally, when talking unofficially about either the standard or its implementations, one mostly uses the term JavaScript.
+자연스레, 비공식으로 불릴 때는 표준 이나 구현 모두 JavaScript라는 단어로 사용되었다.
+The current version of ECMAScript is 5.1, which means the same as ECMA-262, edition 5.1. 
+ECMAScript의 현재 버전은 5.1이고, 이것은  ECMA-262, edition 5.1과 같은 의미다.
+That version has also become an ISO standard: ISO/IEC 16262:2011.
+이 버젼은 ISO표준 또한 되었다.:  ISO/IEC 16262:2011.
 ECMA-262 is managed and evolved by Ecma’s Technical Committee 39 (short: TC39).
-Its members are companies such as Microsoft, Mozilla, or Google, which appoint employees
-to participate in committee work—three names among several: Brendan Eich,
-Allen Wirfs-Brock (editor of ECMA-262) and David Herman. TC39’s work includes
-discussing the design of upcoming versions via open channels such as a mailing list.
-Reaching consensus and creating a standard is not always easy, but thanks to it, Java-
-Script is a truly open language, with implementations by multiple vendors that are
-remarkably compatible. That compatibility is made possible by a very detailed and
-concrete specification. For example, it often uses pseudo-code to specify things. The
-specification is complemented by a test suite called test262 that checks an ECMAScript
-implementation for compliance. It is interesting to note that ECMAScript is not managed
-by the World Wide Web Consortium (W3C). TC39 and the W3C collaborate
-wherever there is overlap between JavaScript and HTML5.
-Historic JavaScript milestones
-It took JavaScript a long time to make an impact. Many technologies existed for a while
-until they were discovered by the mainstream. This section describes what happened
-since JavaScript’s creation until today. Throughout, only the most popular projects are
-mentioned and many are ignored, even if they were first. Two examples: the Dojo
-Toolkit is listed, but there is also the lesser-known qooxdoo, which was created around
-the same time. And Node.js is listed, even though Jaxer existed before it.
+ECMA-262는 ECMA 기술 위원회 39에 의해 관리되고 진화(발달?)되었다.
+
+Its members are companies such as Microsoft, Mozilla, or Google, which appoint employees to participate in committee work—three names among several: Brendan Eich, Allen Wirfs-Brock (editor of ECMA-262) and David Herman. 
+그 멤버들로는 마이크로소프트, 모질라, 구글같은 회사들의 위원회 작업에 참여하는 직원들로 구성되어다 - 그 중 세명의 이름은 Eich, Allen Wirfs-Brock (editor of ECMA-262) 그리고 David Herman다.
+
+TC39’s work includes discussing the design of upcoming versions via open channels such as a mailing list.
+TC39의 일은 메일링 리스트와 같은 오픈 채널들을 이용하여 앞으로의 버젼과 구성(디자인?)을 논의하는 것도 포함되어 있다.
+
+Reaching consensus and creating a standard is not always easy, but thanks to it, Java-Script is a truly open language, with implementations by multiple vendors that are remarkably compatible.
+합의에 도달하고 표준을 만드는 것은 항상 쉬운 일을 아니지만, 덕분에 자바스크립트는 현저히? 호환되는 여러 공급 업체의 의해 구현된 완전한 오픈 언어이다.
+That compatibility is made possible by a very detailed and concrete specification. 
+이 호환성은 매우 상세하고 구체적인 사양에 의해 가능하게 된다.
+For example, it often uses pseudo-code to specify things.
+예를 들면, 종종 일을 지정하기 위해 수도코드를 사용한다.
+The specification is complemented by a test suite called test262 that checks an ECMAScript implementation for compliance. 
+사양은 ECMAScript 구현 준수를 확인하는 test262라는 테스트 suite?에 의해 완성된다.
+It is interesting to note that ECMAScript is not managed by the World Wide Web Consortium (W3C). 
+흥미롭게 주의해야 할 것은 ECMAScript는 W3C에 의해 관리되지 않도록 해야 한다는 것이다.
+TC39 and the W3C collaborate wherever there is overlap between JavaScript and HTML5.
+TC39와 W3C는 자바스크립트와 HTML5가 함께 하는 곳이라면 언제는 공동 작업을 할 수 있다.
+Historic JavaScript milestones It took JavaScript a long time to make an impact. 
+자바스크립트 마일스톤은 영향력 있는 자바스크립트를 만들기 위해 오랜 시간이 걸렸다.?
+Many technologies existed for a while until they were discovered by the mainstream. 
+주류들에 의해 발견될 동안 많은 기술들이 존재한다.
+This section describes what happened since JavaScript’s creation until today. 
+이 섹션에서는 자바스크립트 생성 이후 오늘 까지 무슨일이 있었는지에 대해 설명한다
+Throughout, only the most popular projects are mentioned and many are ignored, even if they were first. 
+전반적으로, 인기있는 프로젝트들은  먼저 언급되었고,  많은 이들은 무시했다. 비록 그들이 처음일 지라도?
+Two examples: the Dojo Toolkit is listed, but there is also the lesser-known qooxdoo, which was created around the same time.
+ 
+And Node.js is listed, even though Jaxer existed before it.
