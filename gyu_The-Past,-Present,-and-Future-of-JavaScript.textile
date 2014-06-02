@@ -122,7 +122,10 @@ It is interesting to note that ECMAScript is not managed by the World Wide Web C
 흥미로운 점은 주의해야 할 것은 ECMAScript는 W3C에 의해 관리되지 않았다.
 TC39 and the W3C collaborate wherever there is overlap between JavaScript and HTML5.
 TC39와 W3C는 자바스크립트와 HTML5가 함께 하는 곳이라면 언제는 공동 작업을 할 수 있다.
-Historic JavaScript milestones It took JavaScript a long time to make an impact. 
+
+h2.Historic JavaScript milestones 
+
+It took JavaScript a long time to make an impact. 
 자바스크립트 마일스톤은 영향력 있는 자바스크립트를 만들기 위해 오랜 시간이 걸렸다.?
 Many technologies existed for a while until they were discovered by the mainstream. 
 주류들이 발견하기 전에 이미 많은 기술들이 존재하였다.
@@ -133,4 +136,4 @@ Throughout, only the most popular projects are mentioned and many are ignored, e
 Two examples: the Dojo Toolkit is listed, but there is also the lesser-known qooxdoo, which was created around the same time.
 두 가지 예를 들면: 도조와 구두는 같은 시기에 나왔지만 두조만이 리스트되었고 구두는 덜 알려졌다. 
 And Node.js is listed, even though Jaxer existed before it.
-jaxer가 먼저 존재했지만 node.js만ㅇ 리스트되었다.
+jaxer가 먼저 존재했지만 node.js만이 리스트 되었다.
