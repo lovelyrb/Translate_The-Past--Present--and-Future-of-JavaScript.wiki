@@ -165,14 +165,24 @@ changing content, changing style, showing and hiding elements, etc.
 컨텐츠와 스타일을 변화하고, 요소를 보여주거나 숨기는 것과 같은 것들........
 
 Dynamic HTML appeared first in Internet Explorer 4 and in Netscape Navigator 4.
-다이나믹한 HTML
-*1999—XMLHttpRequest.* This API lets a client-side script send an HTTP or HTTPS
-request to a server and get back data, usually in a text format (XML, HTML, JSON).
+다이나믹한 HTML은 ie4와 넷스케이프 네비케이터4에서 처음 나타났다.
+
+*1999—XMLHttpRequest.* This API lets a client-side script send an HTTP or HTTPS request to a server and get back data, usually in a text format (XML, HTML, JSON).
+1999년 : 이 api는 클라이언트 사이드 스크립트를 http 또는 https로 서버에게 요청을 보내고, 덱스트 형식으로(xml html json과 같은 ) 데이터를 받는 것을 가능하게 했다. 
+
 It was introduced in Internet Explorer 5.
-*2001—JSON* , a JavaScript-based data exchange format. In 2001, Douglas Crockford
-named and documented JSON (JavaScript Object Notation)—a Lisp-like idea to
-use JavaScript syntax to store data in text format. JSON uses JavaScript literals for
-objects, arrays, strings, numbers, and booleans to represent structured data. Example:
+그것은 ie5에서 소개되었다.
+
+*2001—JSON* , a JavaScript-based data exchange format. 
+2001 자바스크립트 기반의  데이터 교환 포맷
+
+In 2001, Douglas Crockford named and documented JSON (JavaScript Object Notation)— a Lisp-like idea to use JavaScript syntax to store data in text format.
+2001년 더글라스 크락포드는  lisp에서 아이디어를 얻어 데이터를 텍스트 형식으로 저장하는 자바스크립트 문법인 json에 이름을 붙이고 문서화했다.
+
+ JSON uses JavaScript literals for objects, arrays, strings, numbers, and booleans to represent structured data. 
+json은 객체, 배열, 문자열, 숫자들, 불린등을 구조적은 데이터로 표현하기 위해 자바스크립트 리터럴로 사용된다.
+
+Example:
 {
 "first": "Jane",
 "last": "Porter",
@@ -180,9 +190,13 @@ objects, arrays, strings, numbers, and booleans to represent structured data. Ex
 "born": 1890,
 "friends": [ "Tarzan", "Cheeta" ]
 }
-Over the years, JSON has become a popular lightweight alternative to XML, especially
-when structured data is to be represented and not markup. Naturally, JSON is easy to
-consume via JavaScript.
+
+Over the years, JSON has become a popular lightweight alternative to XML, especially when structured data is to be represented and not markup. 
+수년간, json은 마크업이 아닌 구조적인 데이터를 표현할 때 사용되기에 xml의 대안으로 대중적인 인기를 얻게 되었다. 
+
+Naturally, JSON is easy to consume via JavaScript.
+물론, json은 자바스크립트에 의해 쉽게 사용되었다.
+
 *2004—Dojo Toolkit* , a framework for programming JavaScript in the large. The
 Dojo Toolkit facilitates programming in the large by providing the necessary infrastructure:
 an inheritance library, a module system, an API for desktop-style graphical
