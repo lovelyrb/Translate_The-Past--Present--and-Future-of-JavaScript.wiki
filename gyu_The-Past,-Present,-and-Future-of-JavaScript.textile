@@ -153,13 +153,19 @@ jaxer가 먼저 존재했지만 node.js만이 리스트 되었다.
 
 
 ***
-[2014.06.?]
+[2014.06.11]
 
-*1997—Dynamic HTML* . Dynamic HTML allows one to dynamically change the
-content and appearance of a web page. That is achieved by manipulating the Document
-Object Model (DOM) of the page: changing content, changing style, showing and hiding
-elements, etc. Dynamic HTML appeared first in Internet Explorer 4 and in Netscape
-Navigator 4.
+*1997—Dynamic HTML* . Dynamic HTML allows one to dynamically change the content and appearance of a web page. 
+1997년 다이나믹한 HTML. 동적인 HTML은 동적으로 변하는 컨텐츠와 웹페이지의 외관을 가능하게 했다. 
+
+That is achieved by manipulating the Document Object Model (DOM) of the page: 
+그것은 페이지의 문서 객체 모델(DOM)을 다루게 하는 것을 가능하게 했다.
+
+changing content, changing style, showing and hiding elements, etc. 
+컨텐츠와 스타일을 변화하고, 요소를 보여주거나 숨기는 것과 같은 것들........
+
+Dynamic HTML appeared first in Internet Explorer 4 and in Netscape Navigator 4.
+다이나믹한 HTML
 *1999—XMLHttpRequest.* This API lets a client-side script send an HTTP or HTTPS
 request to a server and get back data, usually in a text format (XML, HTML, JSON).
 It was introduced in Internet Explorer 5.
