@@ -210,6 +210,7 @@ an inheritance library, a module system, an API for desktop-style graphical widg
 2005-Ajax, 브라우져 기반의 데스크탑 수준의 어플리케이션
 
 Ajax is a collection of technologies that brings a level of interactivity to web pages that rivals that of desktop applications. 
+Ajax는 웹 페이지간의 상호 작용 기술들의 집합체이다.???
 
 One impressive example of what can be achieved via Ajax was introduced
 in February 2005: Google Maps. You were able to pan and zoom over a map of the
