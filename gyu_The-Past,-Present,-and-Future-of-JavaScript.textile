@@ -156,7 +156,7 @@ jaxer가 먼저 존재했지만 node.js만이 리스트 되었다.
 [2014.06.11]
 
 *1997—Dynamic HTML* . Dynamic HTML allows one to dynamically change the content and appearance of a web page. 
-1997년 다이나믹한 HTML. 동적인 HTML은 동적으로 변하는 컨텐츠와 웹페이지의 외관을 가능하게 했다. 
+1997년 다이나믹 HTML. 동적인 HTML은 동적으로 변하는 컨텐츠와 웹페이지의 외관을 가능하게 했다. 
 
 That is achieved by manipulating the Document Object Model (DOM) of the page: 
 그것은 페이지의 문서 객체 모델(DOM)을 다루게 하는 것을 가능하게 했다.
@@ -168,13 +168,13 @@ Dynamic HTML appeared first in Internet Explorer 4 and in Netscape Navigator 4.
 다이나믹한 HTML은 ie4와 넷스케이프 네비케이터4에서 처음 나타났다.
 
 *1999—XMLHttpRequest.* This API lets a client-side script send an HTTP or HTTPS request to a server and get back data, usually in a text format (XML, HTML, JSON).
-1999년 : 이 api는 클라이언트 사이드 스크립트를 http 또는 https로 서버에게 요청을 보내고, 덱스트 형식으로(xml html json과 같은 ) 데이터를 받는 것을 가능하게 했다. 
+1999년 XMLHttpRequest : 이 api는 클라이언트 사이드 스크립트를 http 또는 https로 서버에게 요청을 보내고, 덱스트 형식으로(xml html json과 같은..) 데이터를 받는 것을 가능하게 했다. 
 
 It was introduced in Internet Explorer 5.
 그것은 ie5에서 소개되었다.
 
 *2001—JSON* , a JavaScript-based data exchange format. 
-2001 자바스크립트 기반의  데이터 교환 포맷
+2001-json, 자바스크립트 기반의  데이터 교환 포맷
 
 In 2001, Douglas Crockford named and documented JSON (JavaScript Object Notation)— a Lisp-like idea to use JavaScript syntax to store data in text format.
 2001년 더글라스 크락포드는  lisp에서 아이디어를 얻어 데이터를 텍스트 형식으로 저장하는 자바스크립트 문법인 json에 이름을 붙이고 문서화했다.
@@ -197,13 +197,21 @@ Over the years, JSON has become a popular lightweight alternative to XML, especi
 Naturally, JSON is easy to consume via JavaScript.
 물론, json은 자바스크립트에 의해 쉽게 사용되었다.
 
-*2004—Dojo Toolkit* , a framework for programming JavaScript in the large. The
-Dojo Toolkit facilitates programming in the large by providing the necessary infrastructure:
-an inheritance library, a module system, an API for desktop-style graphical
-widgets, etc.
-*2005—Ajax* , browser-based desktop-class applications. Ajax is a collection of
-technologies that brings a level of interactivity to web pages that rivals that of desktop
-applications. One impressive example of what can be achieved via Ajax was introduced
+*2004—Dojo Toolkit* , a framework for programming JavaScript in the large. 
+2004-도조 툴킷, 큰 자바스크립트 프로그래밍을 위한 프레임 워크
+
+The Dojo Toolkit facilitates programming in the large by providing the necessary infrastructure:
+도조 툴킷은 필요한 일프라를 제공하여, 큰 프로그래밍을 용이하게 했다: 
+
+an inheritance library, a module system, an API for desktop-style graphical widgets, etc.
+상속 라이브러리, 모듈 시스템, 데스크탑 스타일의 그래픽 위젯 등등
+
+*2005—Ajax* , browser-based desktop-class applications. 
+2005-Ajax, 브라우져 기반의 데스크탑 수준의 어플리케이션
+
+Ajax is a collection of technologies that brings a level of interactivity to web pages that rivals that of desktop applications. 
+
+One impressive example of what can be achieved via Ajax was introduced
 in February 2005: Google Maps. You were able to pan and zoom over a map of the
 world, but only the content that was currently visible was downloaded to the browser.
 After Google Maps came out, Jesse James Garrett noticed that it shared certain traits
