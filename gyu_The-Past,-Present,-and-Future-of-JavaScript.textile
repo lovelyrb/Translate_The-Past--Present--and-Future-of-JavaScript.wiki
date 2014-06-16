@@ -239,14 +239,19 @@ That was a considerable usability improvement from always performing complete pa
 ***
 
 Ajax marked the mainstream breakthrough of JavaScript and dynamic web applications.
-Ajax는 자바 스크립트의 주류 획기적인 동적 웹 응용 프로그램을 표시했다.
+Ajax는 자바 스크립트의 주류 획기적인 동적 웹 응용 프로그램을 표시했다.????
 
 It is interesting to note how long that took—at that point, the Ajax ingredients had been available for years.
+수년 간 Ajax 요소들을 사용할 수 있기까지 얼마나 오래 걸렸나를 아는 것은 무척 흥미롭다.
+
 Since the inception of Ajax, other data formats have become popular (JSON instead of XML), other protocols are used (e.g., Web Sockets in addition to HTTP) and bi-directional communication is possible. 
+Ajax가 처음 나온 이후, 다른 데이터 형식이 인기를 얻게 되었고(XML 대신 JSON), 다른 프로토콜들이 사용되게 되었고(ex, HTTP뿐만 아닌 웹소캣등), 또한 양방향 통신이 가능하게 되었다.
 
 But the basic techniques are still the same. 
+하지만 기본적인 기술들은 여전히 똑같았다.
 
 However, the term Ajax is used much less these days and has mostly been replaced by the more comprehensive term HTML5 (JavaScript plus browser APIs).
+그러나, 요즘엔 Ajax라는 용어가 훨씬 덜 사용되고 주로 포괄적인 용어인 HTML5(자바스크립트+브러우저 API)로 대체되었다.
 
 *2005—Apache CouchDB* , a JavaScript-centric database. 
 
