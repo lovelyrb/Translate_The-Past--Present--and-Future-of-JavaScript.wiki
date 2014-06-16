@@ -254,12 +254,16 @@ However, the term Ajax is used much less these days and has mostly been replaced
 그러나, 요즘엔 Ajax라는 용어가 훨씬 덜 사용되고 주로 포괄적인 용어인 HTML5(자바스크립트+브러우저 API)로 대체되었다.
 
 *2005—Apache CouchDB* , a JavaScript-centric database. 
+2005-아파치 couch db, 자바스크립트 중심의 데이터베이스
 
 Roughly, CouchDB is a JSON database: You feed it JSON objects, without the need to specify a schema in advance. 
+거의, CouchDB는 Json 데이터 베이스이다.: 만약 사전에 스키마를 지정할 필요없이, 그걸을 Json 객체로 공급?하면 된다.
 
 Additionally, you can define views and indexes via JavaScript functions that perform map/reduce operations.
+또한, 맵 역할을 하거나 작업을 줄여주는 자바스크립트의 함수를 통해 뷰와 인덱스를 정의 할 수 있다.
 
 Hence, CouchDB is a very good fit for JavaScript because you can directly work with native data. 
+따라서 CouchDB는 네이티브 데이터로 직접 일 처리를 할 수 있기 때문에 자바스크립트에 매우 적합하다.
 
 Compared to a relational database, there is no mapping-related impedance mismatch. 
 
