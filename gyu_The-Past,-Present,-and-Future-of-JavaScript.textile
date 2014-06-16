@@ -210,14 +210,21 @@ an inheritance library, a module system, an API for desktop-style graphical widg
 2005-Ajax, 브라우져 기반의 데스크탑 수준의 어플리케이션
 
 Ajax is a collection of technologies that brings a level of interactivity to web pages that rivals that of desktop applications. 
-Ajax는 웹 페이지간의 상호 작용 기술들의 집합체이다.???
+Ajax는 데스크탑 어플리케이션의 경쟁 관계인? 라이벌인? 웹 페이지들 간의 상호 작용 수준을 야기하는? 기술들의 모음이다.
 
-One impressive example of what can be achieved via Ajax was introduced
-in February 2005: Google Maps. You were able to pan and zoom over a map of the
-world, but only the content that was currently visible was downloaded to the browser.
-After Google Maps came out, Jesse James Garrett noticed that it shared certain traits
-with other interactive websites. He called these traits “Ajax,” an acronym for Asynchronous
-JavaScript and XML. The two cornerstones of Ajax are: First, loading content
+One impressive example of what can be achieved via Ajax was introduced in February 2005: Google Maps. 
+Ajax를 통해 달성할 수 있는 한 가지 인상적인 예는 2005년 2월 소개되었다 : 구글 맵스
+
+You were able to pan and zoom over a map of the world, but only the content that was currently visible was downloaded to the browser.
+당신의 세계의 지도를 통해 팬과 줌이 가능했지만, 브라우저를 통해 다운로드 된 지도만이 보여졌다.
+
+After Google Maps came out, Jesse James Garrett noticed that it shared certain traits with other interactive websites. 
+구글 맵이 출시된 후,  Jesse James Garrett 구글 맵이 다른 대화형 웹사이드들과 어떤 특성들을 공유한다는 것을 알아차렸다.
+
+He called these traits “Ajax,” an acronym for Asynchronous JavaScript and XML. 
+그는 이러한 특성들을 비동기 자바스크릅트와 XML(Asynchronous JavaScript and XML)의 약자로 "Ajax"라 불렀다.
+
+The two cornerstones of Ajax are: First, loading content
 asynchronously in the background (via XMLHttpRequest). Second, dynamically updating
 the current page with the results (via dynamic HTML). That was a considerable
 usability improvement from always performing complete page reloads.
