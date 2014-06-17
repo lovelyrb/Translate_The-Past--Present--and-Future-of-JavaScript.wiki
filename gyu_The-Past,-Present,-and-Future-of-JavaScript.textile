@@ -275,12 +275,17 @@ CouchDB is just one of several similar “NoSQL” databases.
 CouchDB는 여러 유사한 NoSQL 데이터베이스 중 하나 일 뿐이다.
 
 Most of them have excellent JavaScript support.
-대부분은 우수한 자바스크립트 서포트를 받고 있다.
+대부분은 우수한 자바스크립트의 지원을 받고 있다.
 
-*2006—jQuery* , helping with DOM manipulation. The browser DOM (Document
-Object Model) is one of the most painful parts of client-side web development. jQuery
-made DOM manipulation fun by abstracting over browser differences and by providing
-a powerful fluent-style API for querying and modifying the DOM.
+*2006—jQuery* , helping with DOM manipulation. 
+2006-jQuery, Dom조작을 도와줌
+
+The browser DOM (Document Object Model) is one of the most painful parts of client-side web development. 
+브라우저 DOM은 클라이언트 사이드 웹 개발에서 가장 힘든 부분이다.
+
+jQuery made DOM manipulation fun by abstracting over browser differences and by providing a powerful fluent-style API for querying and modifying the DOM.
+jQuery는 DOM조작을 재미있게 만든다. 
+jQuery는 
 *2007—WebKit* becomes the foundation of the mobile web. Based on prior work
 by KDE, WebKit is an HTML engine that was introduced by Apple in 2003. It was
 open-sourced in 2005. With the introduction of the iPhone in 2007, it became the
