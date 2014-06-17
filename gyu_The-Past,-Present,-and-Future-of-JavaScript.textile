@@ -197,6 +197,8 @@ Over the years, JSON has become a popular lightweight alternative to XML, especi
 Naturally, JSON is easy to consume via JavaScript.
 물론, json은 자바스크립트에 의해 쉽게 사용되었다.
 
+***
+[2014.06.17]
 *2004—Dojo Toolkit* , a framework for programming JavaScript in the large. 
 2004-도조 툴킷, 큰 자바스크립트 프로그래밍을 위한 프레임 워크
 
