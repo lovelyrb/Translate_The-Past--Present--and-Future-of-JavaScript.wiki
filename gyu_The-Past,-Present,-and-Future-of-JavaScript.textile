@@ -284,8 +284,8 @@ The browser DOM (Document Object Model) is one of the most painful parts of clie
 브라우저 DOM은 클라이언트 사이드 웹 개발에서 가장 힘든 부분이다.
 
 jQuery made DOM manipulation fun by abstracting over browser differences and by providing a powerful fluent-style API for querying and modifying the DOM.
-jQuery는 DOM조작을 재미있게 만든다. 
-jQuery는 
+jQuery는 브라우져의 차이를 통한 추상화와 DOM을 조회 및 수정을 위한 강력하고 매끄러운 스타일의 API가 DOM조작을 재미있게 만든다. 
+
 *2007—WebKit* becomes the foundation of the mobile web. Based on prior work
 by KDE, WebKit is an HTML engine that was introduced by Apple in 2003. It was
 open-sourced in 2005. With the introduction of the iPhone in 2007, it became the
