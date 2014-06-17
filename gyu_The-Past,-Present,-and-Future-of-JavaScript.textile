@@ -266,12 +266,16 @@ Hence, CouchDB is a very good fit for JavaScript because you can directly work w
 따라서 CouchDB는 네이티브 데이터로 직접 일 처리를 할 수 있기 때문에 자바스크립트에 매우 적합하다.
 
 Compared to a relational database, there is no mapping-related impedance mismatch. 
+관계형 데이터베이스와 비교하자면, CouchDB에는 매핑 관련 임피던스 불일치가 없다.
 
 Compared to an object database, you avoid many complications because only data is stored, not behavior. 
+객체 데이터베이스와 비교해서 동작이 아닌 저장만 할 뿐이라 복잡함을 피할 수 있다.
 
 CouchDB is just one of several similar “NoSQL” databases. 
+CouchDB는 여러 유사한 NoSQL 데이터베이스 중 하나 일 뿐이다.
 
 Most of them have excellent JavaScript support.
+대부분은 우수한 자바스크립트 서포트를 받고 있다.
 
 *2006—jQuery* , helping with DOM manipulation. The browser DOM (Document
 Object Model) is one of the most painful parts of client-side web development. jQuery
