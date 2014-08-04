@@ -309,17 +309,32 @@ That means if you want to write a cross-platform mobile application, then web te
 
 
 *2008—V8* , JavaScript can be fast. 
+2008년 V8, 자바스크립트는 더 빨라졌다.
 
 When Google introduced its Chrome web browser, one of its highlights was a fast JavaScript engine called V8. 
+구글이 크롬 웹브라우저를 소개했을 때, 장점들중 하나는 v8이라고 불리는 빠른 자바스크립트 엔진이었다.
 
-It changed the perception of JavaScript as being slow and led to a speed race with other browser vendors
-that we are still profiting from. V8 is open source and can be used as a stand-alone
-component whenever one needs a fast embedded language that is widely known.
-*2009—Node.js* , JavaScript on the server. Node.js lets you implement servers that
-perform well under load. To do so, it uses event-driven non-blocking I/O and JavaScript
-(via V8). Node.js creator Ryan Dahl mentions the following reasons for choosing Java-
+It changed the perception of JavaScript as being slow and led to a speed race with other browser vendors that we are still profiting from. 
+그것은 자바스크립트가 느리다는 인식을 바꾸고,  여전히 이익을 얻고자 하는 다른 브라우저 제조사들과의 속도 경쟁을 이끌었다. 
+
+V8 is open source and can be used as a stand-alone component whenever one needs a fast embedded language that is widely known.
+v8은 오픈 소스이고 잘 알려진 빠른 임베디드 언어가 필요할 때 사용 할 수 있는 독립형 컴포넌트이다.
+
+*2009—Node.js* , JavaScript on the server. 
+2009-node.js, 서버에서의 자바스크립트
+
+Node.js lets you implement servers that perform well under load. 
+node.js로 많은 부하에도 잘 동작하는 서버를 구현해보자.
+
+To do so, it uses event-driven non-blocking I/O and JavaScript(via V8). 
+그렇게 하려면, 이벤트 방식의  non-blocking I/O 와 자바스크립트(v8)를 사용해야한다.
+
+Node.js creator Ryan Dahl mentions the following reasons for choosing Java-
 Script:
-• “Because it’s bare and does not come with I/O APIs.” [Node.js can thus introduce
-its own non-blocking APIs.]
-• “Web developers use it already.” [JavaScript is a widely known language, especially
-in a web context.]
+node.js의 창시자인 Ryan Dahl는 자바스크립트를 선택한 몇 가지 이유를 언급했다:
+
+• “Because it’s bare and does not come with I/O APIs.” [Node.js can thus introduce its own non-blocking APIs.]
+** "왜냐하면 자바스크립트는  I/O APIs 없었다." [node.js는 유일한 non-blocking API들을 소개했다.
+
+• “Web developers use it already.” [JavaScript is a widely known language, especially in a web context.]
+
