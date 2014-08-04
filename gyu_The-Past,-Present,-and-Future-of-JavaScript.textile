@@ -337,4 +337,5 @@ node.js의 창시자인 Ryan Dahl는 자바스크립트를 선택한 몇 가지 
 ** "왜냐하면 자바스크립트는  I/O APIs 없었다." [node.js는 유일한 non-blocking API들을 소개했다.
 
 • “Web developers use it already.” [JavaScript is a widely known language, especially in a web context.]
+"웹 개발자들은 그것을 이미 사용하고 있다." [자바스크립트는 특별히 웹 환경에서 잘 알려진 언어다.]
 
