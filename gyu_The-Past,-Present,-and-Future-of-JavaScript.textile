@@ -339,6 +339,7 @@ node.js의 창시자인 Ryan Dahl는 자바스크립트를 선택한 몇 가지 
 • “Web developers use it already.” [JavaScript is a widely known language, especially in a web context.]
 "웹 개발자들은 그것을 이미 사용하고 있다." [자바스크립트는 특별히 웹 환경에서 잘 알려진 언어다.]
 
+***
 • “DOM API is event-based. Everyone is already used to running without threads and on an event loop.” [Web developers are not scared of callbacks.]
 "DOM API는 이벤트 기반이다. 모든 사람들은 스레드가 없고 이벤트 루프에서 실행하는 것에 이미 익숙하다." [웹 개발자들은 콜백을 두려워하지 않는다.]
 
