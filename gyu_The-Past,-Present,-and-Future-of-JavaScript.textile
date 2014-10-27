@@ -361,14 +361,16 @@ The Web had become an exciting ecosystem for applications, and you needed JavaSc
 웹은 흥미로운 어플리케이션의 생태계가 되어갔고, 그 일부가 되기 위해 자바스크립트를 필요로 했다.
 
 As outlined above, many more pieces have since been added to the JavaScript puzzle that helped make it an appealing general-purpose language. 
-
+위에서 설명한 바와 같이, 더 많은 조각들이 자바스크립트 퍼즐에 추가 되어 더 매력적인 범용 언어로 만들어 주었다. 
 
 JavaScript programs have become fast thanks to modern JavaScript engines. 
+자바스크립트 프로그램은 현대적인 자바스크립트 엔진에 의해 더 빨라졌다.
 
 They can use JavaScript-centric databases and exchange data with their environment (e.g. with web services) via JSON.
-
+이젠 자바스크립트 중심의 데이터베이스를 사용할 수 있게 되었고, JSON을 통해 자신의 환경에서(eg. 웹 서비스) 데이터를 교환 할 수 있게 되었다.
 
 Server-side JavaScript allows one to use the same language for the server and for the client. 
+서버 측 자바스크립트는 하나의 서버 및 클라이언트와 같은 언어를 사용할 수 있다.
 
 Node.js also makes it possible to use JavaScript for build scripts and shell scripts.
 
