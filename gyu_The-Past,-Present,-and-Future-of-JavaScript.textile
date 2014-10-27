@@ -352,3 +352,24 @@ The appeal of Node.js for JavaScript programmers goes beyond being able to progr
 That allows you to do clever things such as a fallback for browsers that don’t run sufficiently sophisticated versions of JavaScript: Assemble the pages on the server—with the same code that you are using on JavaScript-enabled clients (examples: FunctionSource’s web server, Yahoo Cocktails).
 Node.js는  최신의 자바스크립트를 따라가지 못하는 브라우저에 대한 대비책 같은 몇 가지 똑똑한 기능을 제공한다: 자바스크립트를 사용하는 클라이언트에서 사용되는 같은 코드의  웹 서버 페이지들을 모은다(예, FunctionSource’s web server, Yahoo Cocktails)
 
+h2. The Present
+
+Dynamic web applications led to JavaScript’s initial popularity. 
+동적인 웹 어플리케이션은 자바스크립트의 초기 인기로 이루어졌다. 
+
+The Web had become an exciting ecosystem for applications, and you needed JavaScript to be part of it. 
+웹은 흥미로운 어플리케이션의 생태계가 되어갔고, 그 일부가 되기 위해 자바스크립트를 필요로 했다.
+
+As outlined above, many more pieces have since been added to the JavaScript puzzle that helped make it an appealing general-purpose language. 
+
+
+JavaScript programs have become fast thanks to modern JavaScript engines. 
+
+They can use JavaScript-centric databases and exchange data with their environment (e.g. with web services) via JSON.
+
+
+Server-side JavaScript allows one to use the same language for the server and for the client. 
+
+Node.js also makes it possible to use JavaScript for build scripts and shell scripts.
+
+Lastly, JavaScript is possibly the most open programming language there is: no single party controls it, there is a well-written specification for it (whose value cannot be overestimated), and there are several highly compatible implementations available.
