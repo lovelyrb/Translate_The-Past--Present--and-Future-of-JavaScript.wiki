@@ -398,7 +398,8 @@ Support for concurrency is important and several options for JavaScript are curr
 Finally, HTML5 is becoming a compelling platform, not just for web applications, but also for mobile applications and desktop applications.
 마지막으로, HTML5은 웹 응용 프로그램 뿐만 아니라, 모바일 어플리케이션 및 데스크탑 어플리케이션등을 위한  강력한 플랫폼이 되고 있다.
 
-Evolving the language
+h3. Evolving the language
+
 After ECMAScript 3, there was a period where TC39 was divided on how to evolve the
 language. A meeting in August 2008 resolved the division. The agreement was to develop
 both an incremental update (which eventually became ECMAScript 5) and major
