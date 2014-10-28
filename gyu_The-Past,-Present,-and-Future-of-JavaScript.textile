@@ -397,3 +397,103 @@ Support for concurrency is important and several options for JavaScript are curr
 
 Finally, HTML5 is becoming a compelling platform, not just for web applications, but also for mobile applications and desktop applications.
 마지막으로, HTML5은 웹 응용 프로그램 뿐만 아니라, 모바일 어플리케이션 및 데스크탑 어플리케이션등을 위한  강력한 플랫폼이 되고 있다.
+
+Evolving the language
+After ECMAScript 3, there was a period where TC39 was divided on how to evolve the
+language. A meeting in August 2008 resolved the division. The agreement was to develop
+both an incremental update (which eventually became ECMAScript 5) and major
+new language features. Those features were code-named Harmony, due to the nature
+of the meeting. ECMAScript Harmony is too large in scope to fit into a single version.
+Hence, there is another code name, ECMAScript.next, for the next version of ECMA Script. ECMAScript.next will probably become ECMAScript 6. Harmony’s requirements
+and goals are described as follows on the ECMAScript wiki [2 on page 33]:
+Requirements:
+• New features require concrete demonstrations.
+• Keep the language pleasant for casual developers.
+• Preserve the “start small and iteratively prototype” nature of the language.
+Goal 1 (of several) is for ECMAScript Harmony to “be a better language for writing ...”
+a. complex applications;
+b. libraries (possibly including the DOM) shared by those applications;
+c. code generators targeting the new edition.
+
+
+How features are added to ECMAScript.next
+The process for adding a new feature to the standard is as follows. First, a proposal for
+the feature is written, by a “champion”, an expert in the relevant domain. That avoids
+some of the dangers of “design by committee”. Next, promising proposals are fieldtested
+via prototype implementations in one or more browsers. If the feature proves
+itself, its specification is added to the ECMAScript.next draft [3 on page 33]. Naturally,
+while taking feedback from the field test into account.
+The following sections describe several ECMAScript.next proposals. Some of them are
+likely to be included (e.g. let), others are still under discussion (e.g., class declarations,
+more number types). Until the projected completion of ECMAScript.next at the end
+of 2013, nothing is set in stone. Features might change or TC39 might consider ECMAScript.
+next as having become too large and discard features.
+Block scoping via let and const
+In current JavaScript, variables are function-scoped—if you declare a variable via var,
+it exists within all of the innermost function that surrounds it. In the following example,
+tmp is not confined to the then-block:
+function order(x, y) {
+console.log(tmp); // undefined
+if (x > y) {
+var tmp = x;
+x = y;
+y = tmp;
+}
+return [x, y];
+}
+ECMAScript.next will additionally have block-scoped bindings. Those are supported
+by let, const and block functions (function declarations becoming block-scoped). The
+let statement is a block-scoped version of var (“let is the new var“). Variables declared
+by it exist only within the innermost inclosing block. For example:
+function order(x, y) {
+console.log(tmp); // ReferenceError: tmp is not defined
+if (x > y) {
+let tmp = x;
+x = y;
+y = tmp;
+}
+return [x, y];
+}
+const is similar to let, but variables declared by it can only be initialized once and
+cannot be changed afterward—they are read-only. Furthermore, you get an error if you
+read the variable before it has been initialized. For example:
+const BUFFER_SIZE = 256;
+Handling parameters, assignment
+ECMAScript.next will make the special variable arguments obsolete. Instead, one will
+be able to use parameter default values and rest parameters:
+// Parameter default values
+function foo(mandatory, optional1=123, optional2="abc") { ... }
+// Rest parameters
+function bar(arg1, ...remainingArguments) { ... }
+Assignment can be destructuring, it can extract values from the right-hand side, via a
+simple form of pattern matching:
+// Swap the values of a and b
+let [b, a] = [a, b];
+
+// Assign the value of property x to horiz
+let { x: horiz } = { x: 5, y: 3 };
+console.log(horiz); // 5
+Destructuring works even for parameters, which is handy if you want to have labeled
+optional parameters:
+// Declare
+function moveBy(point, { x = 0, y = 0 }) {
+...
+}
+// Call
+moveBy(somePoint, { x: 2, y: 7 });
+moveBy(somePoint, {});
+One can also allow the object with the optional parameters to be omitted:
+// Declare
+function moveBy(point, { x = 0, y = 0 } = { x: 0, y: 0 }) {
+...
+}
+// Call
+moveBy(somePoint);
+The invocation analog of a rest parameter is the spread operator:
+function myfunc(...args) {
+otherfunc(...args);
+}
+In ECMAScript 5, you would write the following code, instead:
+function myfunc() {
+otherfunc.apply(null, arguments);
+}
