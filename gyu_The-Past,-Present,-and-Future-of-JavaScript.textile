@@ -114,7 +114,7 @@ TC39’s work includes discussing the design of upcoming versions via open chann
 TC39의 일은 메일링 리스트와 같은 오픈 채널들을 이용하여 앞으로의 버젼과 구성(디자인?)을 논의하는 것도 포함되어 있다.
 
 * Reaching consensus and creating a standard is not always easy, but thanks to it, Java-Script is a truly open language, with implementations by multiple vendors that are remarkably compatible.
-합의에 도달하고 표준을 만드는 것은 항상 쉬운 일을 아니지만, 덕분에 자바스크립트는 잘 협력되는 여러 공급 업체의 의해 구현된 완전한 오픈 언어이다.
+합의에 도달하고 표준을 만드는 것은 항상 쉬운 일을 아니지만 n, 덕분에 자바스크립트는 잘 협력되는 여러 공급 업체의 의해 구현된 완전한 오픈 언어이다.
 
 That compatibility is made possible by a very detailed and concrete specification. 
 그 협력은 매우 상세하고 구체적인 명세를 만드는 것을 가능하게 했다.
